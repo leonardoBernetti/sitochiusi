@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Canopo etrusco chiusino">
+    <rect width="400" height="280" fill="#a83a1a" opacity="0.05"/>
+
+    <g transform="translate(200, 150)">
+        <!-- corpo del vaso -->
+        <path d="M-60,-60 Q-75,-30 -65,10 Q-75,50 -50,90 L50,90 Q75,50 65,10 Q75,-30 60,-60 Z"
+              fill="#a83a1a" opacity="0.15" stroke="#a83a1a" stroke-width="2"/>
+
+        <!-- collo / coperchio -->
+        <ellipse cx="0" cy="-60" rx="60" ry="8" fill="#a83a1a" opacity="0.4"/>
+        <ellipse cx="0" cy="-72" rx="35" ry="5" fill="#a83a1a" opacity="0.5"/>
+
+        <!-- testa stilizzata sul coperchio -->
+        <circle cx="0" cy="-90" r="18" fill="#a83a1a" opacity="0.5"/>
+        <circle cx="-6" cy="-92" r="2" fill="#3a1f10"/>
+        <circle cx="6" cy="-92" r="2" fill="#3a1f10"/>
+
+        <!-- decorazioni a fasce -->
+        <path d="M-60,-20 Q-30,-15 0,-20 Q30,-15 60,-20"
+              stroke="#a83a1a" stroke-width="1.5" fill="none" opacity="0.7"/>
+        <path d="M-58,20 Q-30,15 0,20 Q30,15 58,20"
+              stroke="#a83a1a" stroke-width="1.5" fill="none" opacity="0.7"/>
+
+        <!-- meandro -->
+        <path d="M-50,40 L-40,40 L-40,32 L-30,32 L-30,48 L-20,48 L-20,40 L-10,40 L-10,32 L0,32 L0,48 L10,48 L10,40 L20,40 L20,32 L30,32 L30,48 L40,48 L40,40 L50,40"
+              stroke="#a83a1a" stroke-width="1.2" fill="none" opacity="0.8"/>
+    </g>
+</svg>

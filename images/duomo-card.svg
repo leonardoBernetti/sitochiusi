@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120" role="img" aria-label="Facciata del Duomo">
+    <path d="M40,110 L40,50 L100,20 L160,50 L160,110 Z"
+          fill="none" stroke="#a83a1a" stroke-width="2"/>
+    <rect x="90" y="70" width="20" height="40" fill="#a83a1a" opacity="0.2"/>
+    <circle cx="100" cy="55" r="6" fill="none" stroke="#a83a1a" stroke-width="1.5"/>
+    <path d="M30,110 L170,110" stroke="#a83a1a" stroke-width="2"/>
+</svg>

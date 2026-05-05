@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Labirinto di Porsenna">
+    <rect width="400" height="280" fill="#a83a1a" opacity="0.05"/>
+
+    <!-- contorno -->
+    <rect x="60" y="40" width="280" height="200" fill="none" stroke="#a83a1a" stroke-width="2.5"/>
+
+    <!-- cunicoli a spirale -->
+    <path d="M90,70 L310,70 L310,210 L120,210 L120,100 L280,100 L280,180 L150,180 L150,130 L250,130 L250,160 L180,160"
+          fill="none" stroke="#a83a1a" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- punto centrale -->
+    <circle cx="220" cy="160" r="5" fill="#a83a1a"/>
+
+    <!-- scritta -->
+    <text x="200" y="270" text-anchor="middle" fill="#a83a1a"
+          font-family="Cinzel, Times New Roman, serif" font-size="12"
+          opacity="0.5" letter-spacing="3">PORSENNA</text>
+</svg>

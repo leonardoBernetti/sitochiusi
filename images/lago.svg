@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Lago di Chiusi">
+    <rect width="400" height="280" fill="#a83a1a" opacity="0.05"/>
+
+    <!-- sole -->
+    <circle cx="320" cy="80" r="28" fill="none" stroke="#a83a1a" stroke-width="2" opacity="0.6"/>
+
+    <!-- collina -->
+    <path d="M50,180 Q120,100 200,130 Q280,160 350,140"
+          fill="#a83a1a" opacity="0.15" stroke="#a83a1a" stroke-width="2"/>
+
+    <!-- onde lago -->
+    <path d="M30,200 Q70,190 110,200 T190,200 T270,200 T370,200"
+          fill="none" stroke="#a83a1a" stroke-width="2"/>
+    <path d="M30,220 Q70,210 110,220 T190,220 T270,220 T370,220"
+          fill="none" stroke="#a83a1a" stroke-width="1.5" opacity="0.7"/>
+    <path d="M30,240 Q70,232 110,240 T190,240 T270,240 T370,240"
+          fill="none" stroke="#a83a1a" stroke-width="1" opacity="0.5"/>
+
+    <!-- canne -->
+    <path d="M70,200 L70,175 M75,200 L75,170 M80,200 L80,178"
+          stroke="#a83a1a" stroke-width="1.5" opacity="0.6"/>
+    <path d="M310,200 L310,175 M315,200 L315,170 M320,200 L320,180"
+          stroke="#a83a1a" stroke-width="1.5" opacity="0.6"/>
+
+    <!-- uccello -->
+    <path d="M180,90 Q190,82 200,90 Q210,82 220,90"
+          stroke="#a83a1a" stroke-width="2" fill="none"/>
+</svg>

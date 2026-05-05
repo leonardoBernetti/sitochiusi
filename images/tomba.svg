@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Tomba etrusca">
+    <rect width="400" height="280" fill="#a83a1a" opacity="0.05"/>
+
+    <!-- tumulo -->
+    <path d="M120,240 L120,140 A80,80 0 0,1 280,140 L280,240 Z"
+          fill="#a83a1a" opacity="0.2" stroke="#a83a1a" stroke-width="2.5"/>
+
+    <!-- ingresso -->
+    <path d="M150,240 L150,160 A50,50 0 0,1 250,160 L250,240"
+          fill="#a83a1a" opacity="0.5"/>
+
+    <!-- pietre laterali -->
+    <rect x="60" y="200" width="50" height="40" fill="#a83a1a" opacity="0.25"/>
+    <rect x="290" y="200" width="50" height="40" fill="#a83a1a" opacity="0.25"/>
+    <rect x="80" y="180" width="40" height="20" fill="#a83a1a" opacity="0.2"/>
+    <rect x="280" y="180" width="40" height="20" fill="#a83a1a" opacity="0.2"/>
+
+    <!-- terreno -->
+    <path d="M30,240 L370,240" stroke="#a83a1a" stroke-width="2"/>
+
+    <!-- piccola scimmia stilizzata (Tomba della Scimmia) -->
+    <g transform="translate(200, 105)" opacity="0.7">
+        <circle cx="0" cy="0" r="8" fill="#a83a1a"/>
+        <circle cx="-5" cy="-2" r="1.5" fill="#3a1f10"/>
+        <circle cx="5" cy="-2" r="1.5" fill="#3a1f10"/>
+    </g>
+</svg>
