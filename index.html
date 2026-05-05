@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chiusi, antica città etrusca in provincia di Siena. Storia, cosa vedere, contatti.">
+    <title>Chiusi — La città di Porsenna</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">C</span>
+                <span class="logo-text">Chiusi</span>
+            </a>
+
+            <nav class="nav" aria-label="Menu principale">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="storia.html" class="nav-link">Storia</a></li>
+                    <li><a href="cosa-vedere.html" class="nav-link">Cosa vedere</a></li>
+                    <li><a href="contatti.html" class="nav-link">Contatti</a></li>
+                </ul>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Cambia tema chiaro/scuro">
+                <span class="theme-icon-light" aria-hidden="true">☀</span>
+                <span class="theme-icon-dark" aria-hidden="true">☾</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">Provincia di Siena · Toscana</p>
+                    <h1 class="hero-title">Chiusi<br><span class="hero-title-sub">la città di Porsenna</span></h1>
+                    <p class="hero-lead">
+                        Tremila anni di storia stratificati su un colle a 398 metri sul livello del mare, 
+                        nel mezzo della Valdichiana. Dalle gallerie etrusche ai mosaici paleocristiani, 
+                        dal lago al Duomo: un piccolo borgo che è stato grande.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="storia.html" class="btn btn-primary">Scopri la storia</a>
+                        <a href="cosa-vedere.html" class="btn btn-ghost">Cosa vedere</a>
+                    </div>
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <img src="images/hero-arco.svg" alt="Arco etrusco con vaso">
+                </div>
+            </div>
+        </section>
+
+        <!-- DATI A COLPO D'OCCHIO -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="stat-number">~8.000</span>
+                        <span class="stat-label">abitanti</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">VIII a.C.</span>
+                        <span class="stat-label">primi insediamenti</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3.000</span>
+                        <span class="stat-label">iscrizioni etrusche</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">398 m</span>
+                        <span class="stat-label">altitudine</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HIGHLIGHTS -->
+        <section class="highlights">
+            <div class="container">
+                <header class="section-header">
+                    <p class="eyebrow">Dove andare</p>
+                    <h2>Tre cose da non perdere</h2>
+                </header>
+
+                <div class="cards">
+                    <article class="card">
+                        <div class="card-art" aria-hidden="true">
+                            <img src="images/duomo-card.svg" alt="Cattedrale di San Secondiano">
+                        </div>
+                        <h3>Cattedrale di San Secondiano</h3>
+                        <p>Una delle chiese più antiche della Toscana (VI secolo), con diciotto colonne romane di reimpiego, tutte diverse, e la navata dipinta a finto mosaico in stile ravennate.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-art" aria-hidden="true">
+                            <img src="images/labirinto-card.svg" alt="Labirinto di Porsenna">
+                        </div>
+                        <h3>Labirinto di Porsenna</h3>
+                        <p>Cunicoli etruschi del V secolo a.C. che si snodano sotto la città, tradizionalmente identificati con il leggendario mausoleo del re Porsenna descritto da Plinio il Vecchio.</p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-art" aria-hidden="true">
+                            <img src="images/lago-card.svg" alt="Lago di Chiusi">
+                        </div>
+                        <h3>Lago di Chiusi</h3>
+                        <p>Secondo lago naturale della Toscana, oasi WWF dal 2000. Punto di sosta per il falco pescatore, il cavaliere d'Italia e altri uccelli migratori. A 5 km dal centro storico.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CURIOSITÀ INTERATTIVE (JS dinamico) -->
+        <section class="curiosita">
+            <div class="container">
+                <header class="section-header">
+                    <p class="eyebrow">Lo sapevi che...</p>
+                    <h2>Curiosità a caso su Chiusi</h2>
+                    <p class="section-sub">Premi il pulsante per pescarne una.</p>
+                </header>
+
+                <div class="curiosita-box">
+                    <div id="curiosita-output" class="curiosita-output">
+                        Clicca sul bottone qui sotto per scoprire una curiosità sulla città.
+                    </div>
+                    <button id="curiosita-btn" class="btn btn-primary">Pesca una curiosità</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 — Sito didattico su Chiusi (SI). Realizzato come progetto scolastico.</p>
+            <p class="footer-meta">Istituto "Rosselli-Rasetti" · Castiglione del Lago</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
